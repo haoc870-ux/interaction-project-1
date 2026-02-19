@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Garden of Forking Paths</title>
+  <link rel="stylesheet" href="garden.css" />
+</head>
+
+<body>
+
+  <div class="columns" aria-label="Three-column layout">
+
+    <div class="col col-left" aria-hidden="true">
+      <div class="flowerpanel flowerpanel-left" aria-hidden="true">
+        <img class="flowerimg flowerimg-left" src="flower.png" alt="" />
+      </div>
+    </div>
+
+    <div class="col col-mid">
+      <main class="page" aria-label="The Garden of Forking Paths">
+        <header class="header">
+          <div class="title">The Garden of Forking Paths</div>
+          <div class="author">To Victoria Ocampo</div>
+        </header>
+
+        <section class="content" aria-label="Node 1">
+          <p class="text" style="--x:-140px">
+            In a history of the war, Captain Liddell Hart notes a British offensive delayed by torrential rain—
+            a small postponement with “no special significance.” Yet a deposition, signed by Dr. Yu Tsun,
+            suggests that the delay hid a different cause entirely. The first pages are missing.
+          </p>
+          <p class="text" style="--x:180px">
+            Yu Tsun hangs up the phone and recognizes the German voice at once: Captain Richard Madden.
+            Madden in Viktor Runeberg’s office can only mean one thing—the network has been uncovered.
+            Arrest, interrogation, disappearance: even the order of those words feels irrelevant.
+          </p>
+          <p class="text" style="--x:-60px">
+            Yu Tsun knows one fact that matters: the exact site of the new British artillery park on the Ancre.
+            He cannot send it by voice. His voice is too human, too local, too weak. The Chief sits in Berlin,
+            turning pages of newspapers, waiting for a sign that can be read.
+          </p>
+          <p class="text" style="--x:120px">
+            If the name could enter the public record—if it could appear where the enemy must look—
+            then the secret might travel without him. Yu Tsun says aloud, calmly, as if rehearsing:
+            “I must flee.”
+          </p>
+        </section>
+
+        <input class="state" type="radio" name="g1" id="g10" checked>
+        <input class="state" type="radio" name="g1" id="g1A">
+        <input class="state" type="radio" name="g1" id="g1B">
+
+        <nav class="choices" id="g1Choices" aria-label="Node 1 choices">
+          <label class="choice" for="g1A">A — flee and transmit the intelligence</label>
+          <label class="choice" for="g1B">B — surrender to avoid a pointless death</label>
+        </nav>
+
+        <section class="result" aria-label="Node 1 result">
+          <section class="ending1" aria-label="Node 1B ending">
+            <p class="endtext">
+              You surrender. The secret dies in a report that no one reads twice.
+              The rain remains “without significance,” and the postponed offensive proceeds unchanged.
+              The story ends by refusing its own mechanism: no name, no signal, no fork.
+            </p>
+            <div class="forward" aria-label="Continue forward">
+              <div class="forwardtitle">Continue forward</div>
+              <div class="forwardchoices">
+                <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+              </div>
+            </div>
+            <div class="backbar reveal back1e">
+              <button class="backbtn" type="button" data-check="g10">Back to previous memory</button>
+            </div>
+          </section>
+
+          <section class="node2" aria-label="Node 2">
+            <p class="text" style="--x:200px">
+              Yu Tsun sits up in the bed as if the act itself could delay time.
+              In a silence so perfect it becomes accusatory, he empties his pockets:
+              an American watch, a nickel-plated chain, loose coins, a handkerchief,
+              keys that prove his guilt, and—almost absurdly—a revolver with a single bullet.
+            </p>
+            <p class="text" style="--x:-140px">
+              He weighs the gun in his palm, not to prepare for courage but to imitate it.
+              A pistol shot, he thinks, can be heard for a great distance—but not as far as Berlin.
+              The secret needs another vehicle: something louder than a voice, more permanent than speech.
+            </p>
+            <p class="text" style="--x:60px">
+              In ten minutes he forms his plan. It is not elegant. It is not honorable.
+              It is, however, capable of being printed.
+            </p>
+
+            <input class="state" type="radio" name="g2" id="g20" checked>
+            <input class="state" type="radio" name="g2" id="g2A">
+            <input class="state" type="radio" name="g2" id="g2B">
+
+            <nav class="choices choices2" id="g2Choices" aria-label="Node 2 choices">
+              <label class="choice" for="g2A">A — send a letter / telegram</label>
+              <label class="choice" for="g2B">B — use a “murder” to place the name in the news</label>
+            </nav>
+
+            <div class="backbar reveal back2">
+              <button class="backbtn" type="button" data-check="g10">Back to previous memory</button>
+            </div>
+
+            <section class="result2" aria-label="Node 2 result">
+              <section class="ending2" aria-label="Node 2A ending">
+                <p class="endtext">
+                  You send the message into ordinary channels: offices, stamps, clerks, delays.
+                  A telegram can fail for the smallest reasons, and a letter can vanish by being merely one among many.
+                  The name never becomes public; the Chief never sees it. Your escape becomes only escape.
+                </p>
+                <div class="forward" aria-label="Continue forward">
+                  <div class="forwardtitle">Continue forward</div>
+                  <div class="forwardchoices">
+                    <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                    <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                  </div>
+                </div>
+                <div class="backbar reveal back2e">
+                  <button class="backbtn" type="button" data-check="g20">Back to previous memory</button>
+                </div>
+              </section>
+
+              <section class="node3" aria-label="Node 3">
+                <p class="text" style="--x:-180px">
+                  The telephone directory offers a single usable fact: a name and an address,
+                  the one person whose surname can carry what Yu Tsun cannot say aloud.
+                  He admits he is timid; he admits the plan is terrible. Yet he also believes
+                  the Chief fears him for reasons older than politics—reasons of race, lineage, inheritance.
+                </p>
+                <p class="text" style="--x:150px">
+                  He dresses in silence, looks once into the mirror as if taking leave of himself,
+                  and slips out. The street is nearly empty, which makes him feel more visible.
+                  At the station, the train is about to leave. He boards quickly.
+                </p>
+                <p class="text" style="--x:-80px">
+                  As the carriages pull out, Yu Tsun glimpses Richard Madden running along the platform,
+                  furious and helpless. The duel has begun. Yu Tsun’s first victory is measured in minutes.
+                </p>
+
+                <input class="state" type="radio" name="g3" id="g30" checked>
+                <input class="state" type="radio" name="g3" id="g3A">
+                <input class="state" type="radio" name="g3" id="g3B">
+
+                <nav class="choices choices3" id="g3Choices" aria-label="Node 3 choices">
+                  <label class="choice" for="g3A">A — avoid strangers and keep fleeing</label>
+                  <label class="choice" for="g3B">B — enter the garden to meet Stephen Albert</label>
+                </nav>
+
+                <div class="backbar reveal back3">
+                  <button class="backbtn" type="button" data-check="g20">Back to previous memory</button>
+                </div>
+
+                <section class="result3" aria-label="Node 3 result">
+                  <section class="ending3" aria-label="Node 3A ending">
+                    <p class="endtext">
+                      You keep fleeing without choosing a destination. The plan collapses into motion.
+                      Without the “right” name, the world refuses to print anything that matters.
+                      Madden becomes the only certainty, and the secret remains locked in your mouth.
+                    </p>
+                    <div class="forward" aria-label="Continue forward">
+                      <div class="forwardtitle">Continue forward</div>
+                      <div class="forwardchoices">
+                        <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                        <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                      </div>
+                    </div>
+                    <div class="backbar reveal back3e">
+                      <button class="backbtn" type="button" data-check="g30">Back to previous memory</button>
+                    </div>
+                  </section>
+
+                  <section class="node4" aria-label="Node 4">
+                    <p class="text" style="--x:220px">
+                      Yu Tsun gets off at Ashgrove. A lamp lights the platform, but the children’s faces remain in shadow.
+                      One asks, as if expecting him: “Are you going to Dr. Stephen Albert’s house?”
+                      They give him directions: take the road to the left, and at every crossroad, bear left.
+                    </p>
+                    <p class="text" style="--x:-160px">
+                      He throws them his last coin and walks into a countryside that feels staged for an ending:
+                      a dirt road, trees interlacing overhead, a round moon low enough to seem deliberate.
+                      For a moment he imagines Madden has divined his intent—then rejects the thought.
+                    </p>
+                    <p class="text" style="--x:100px">
+                      “Always left” reminds him of labyrinths, of hidden courtyards, of formulas passed down like folk wisdom.
+                      And it reminds him of Ts’ui Pên, his ancestor, who renounced power to create a book and a labyrinth—
+                      a work that, rumor said, had failed.
+                    </p>
+
+                    <input class="state" type="radio" name="g4" id="g40" checked>
+                    <input class="state" type="radio" name="g4" id="g4A">
+                    <input class="state" type="radio" name="g4" id="g4B">
+
+                    <nav class="choices choices4" id="g4Choices" aria-label="Node 4 choices">
+                      <label class="choice" for="g4A">A — understand it as a branching structure of time</label>
+                      <label class="choice" for="g4B">B — understand the garden as a physical maze</label>
+                    </nav>
+
+                    <div class="backbar reveal back4">
+                      <button class="backbtn" type="button" data-check="g30">Back to previous memory</button>
+                    </div>
+
+                    <section class="result4" aria-label="Node 4 result">
+                      <section class="ending4" aria-label="Node 4B ending">
+                        <p class="endtext">
+                          You treat the garden as mere geometry—hedges, paths, a center to be reached.
+                          But this labyrinth does not end in a courtyard; it ends in a decision.
+                          You mistake the form for the truth, and the truth slips away like a path you never took.
+                        </p>
+                        <div class="forward" aria-label="Continue forward">
+                          <div class="forwardtitle">Continue forward</div>
+                          <div class="forwardchoices">
+                            <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                            <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                          </div>
+                        </div>
+                        <div class="backbar reveal back4e">
+                          <button class="backbtn" type="button" data-check="g40">Back to previous memory</button>
+                        </div>
+                      </section>
+
+                      <section class="node5" aria-label="Node 5">
+                        <p class="text" style="--x:-120px">
+                          Stephen Albert reveals Ts’ui Pên’s secret: the “labyrinth” is not a place of walls,
+                          but the novel itself—an invisible maze of time. A letter proves it:
+                          “I leave to various future times… my garden of forking paths.”
+                        </p>
+                        <p class="text" style="--x:180px">
+                          In Ts’ui Pên, all alternatives occur. Contradictions are not mistakes;
+                          they are branching futures that diverge and converge.
+                          Yu Tsun senses invisible versions of the moment multiplying around them.
+                        </p>
+                        <p class="text" style="--x:-200px">
+                          Captain Madden arrives. Yu Tsun asks to see the letter again, raises the revolver, and shoots.
+                          Albert falls instantly. Madden arrests Yu Tsun—yet the name “Albert” enters the newspapers,
+                          and the secret reaches Berlin. What remains is only remorse.
+                        </p>
+                        <p class="text" style="--x:80px">
+                          The garden, for a second, feels crowded with lives you did not live.
+                          Then the paths collapse into the next entrance.
+                        </p>
+
+                        <div class="forward" aria-label="Choose next entrance">
+                          <div class="forwardtitle">Choose an entrance</div>
+                          <div class="forwardchoices">
+                            <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                            <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                          </div>
+                        </div>
+                      </section>
+
+                    </section>
+                  </section>
+                </section>
+              </section>
+            </section>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div class="col col-right" aria-hidden="true">
+      <div class="flowerpanel flowerpanel-right" aria-hidden="true">
+        <img class="flowerimg flowerimg-right" src="flower.png" alt="" />
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".backbtn");
+      if (!btn) return;
+      const radio = document.getElementById(btn.dataset.check);
+      if (radio) radio.checked = true;
+    });
+
+    (() => {
+      const els = [...document.querySelectorAll(".text")];
+      const m = els.map((el, i) => ({ el, s: .1 + (i % 7) * .035, p: (i * 1.7) % (Math.PI * 2), a: 10 + (i % 5) * 4 }));
+      let r = 0;
+      const u = () => {
+        r = 0;
+        const y = scrollY || 0;
+        for (const t of m) t.el.style.setProperty("--floatY", (Math.sin(y * t.s * .02 + t.p) * t.a).toFixed(2) + "px");
+      };
+      addEventListener("scroll", () => { if (!r) r = requestAnimationFrame(u); }, { passive: true });
+      addEventListener("resize", u, { passive: true });
+      u();
+    })();
+  </script>
+
+</body>
+</html>

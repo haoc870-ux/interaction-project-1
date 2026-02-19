@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Book of Sand</title>
+  <link rel="stylesheet" href="sand.css" />
+</head>
+
+<body>
+
+  <div class="columns" aria-label="Three-column layout">
+    <div class="col col-left">
+      <main class="page">
+        <div class="layout">
+          <div class="leftcol">
+
+            <header class="header header-sticky">
+              <div class="title">The Book of Sand</div>
+              <div class="author">– Jorge Luis Borges</div>
+            </header>
+
+            <div class="stage">
+
+              <section class="content">
+                <div class="loopblock" style="--n:4">
+                  <p class="text seq" style="--i:0">
+                    The line is made of infinite points; the plane, of infinite lines; the volume, of infinite planes.
+                    This is not the best way to begin my story, but mine is true.
+                  </p>
+                  <p class="text seq" style="--i:1">
+                    I live alone in a fourth-floor apartment on Belgrano Street, in Buenos Aires.
+                    One evening, a stranger knocked at my door. He was tall, dressed in gray,
+                    carrying a gray suitcase, and spoke with a foreign accent.
+                  </p>
+                  <p class="text seq" style="--i:2">A kind of gloom emanated from him.</p>
+                  <p class="text seq" style="--i:3">“I sell Bibles,” he said.</p>
+                </div>
+              </section>
+
+              <input class="state" type="radio" name="s1" id="s10" checked>
+              <input class="state" type="radio" name="s1" id="s1A">
+              <input class="state" type="radio" name="s1" id="s1B">
+
+              <nav class="choices reveal" id="s1Choices" style="--after:4">
+                <label class="choice" for="s1A">A — refuse the stranger</label>
+                <label class="choice" for="s1B">B — let him show the book</label>
+              </nav>
+
+              <section class="result">
+
+                <section class="ending1" id="ending1">
+                  <div class="loopblock" style="--n:2">
+                    <p class="endtext seq" style="--i:0">
+                      You refuse him at the door. The suitcase remains closed.
+                      Whatever it contained never crosses the threshold.
+                      The night continues as if nothing had happened.
+                    </p>
+                    <p class="endtext seq" style="--i:1">
+                      Yet other entrances remain: a garden where time divides,
+                      and ruins where a dream seeks a body.
+                    </p>
+                  </div>
+
+                  <div class="forward reveal" style="--after:2">
+                    <div class="forwardtitle">Continue forward</div>
+                    <div class="forwardchoices">
+                      <a class="forwardchoice" href="garden.html">A — go to the garden path</a>
+                      <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                    </div>
+
+                    <div class="backbar reveal back1e" style="--after:3">
+                      <button class="backbtn" type="button" data-check="s10" data-scroll="#s1Choices">
+                        Back to previous memory
+                      </button>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="node2" id="node2">
+
+                  <div class="loopblock" style="--n:4">
+                    <p class="text seq" style="--i:0">
+                      He opened the suitcase and laid the book on the table.
+                      It was bound in cloth, strangely heavy for its size.
+                      On the spine were the words “Holy Writ” and “Bombay.”
+                    </p>
+                    <p class="text seq" style="--i:1">
+                      The pages were printed in double columns and numbered in Arabic numerals.
+                      A left page might bear a number in the tens of thousands;
+                      the facing page, one in the hundreds.
+                    </p>
+                    <p class="text seq" style="--i:2">
+                      I turned a page and saw a small illustration—an anchor, crudely drawn.
+                      “Look at it closely,” the stranger said. “You will never see it again.”
+                    </p>
+                    <p class="text seq" style="--i:3">
+                      When I searched for the image again, it was gone.
+                      He told me the book was called the Book of Sand,
+                      because neither the book nor the sand has any beginning or end.
+                    </p>
+                  </div>
+
+                  <input class="state" type="radio" name="s2" id="s20" checked>
+                  <input class="state" type="radio" name="s2" id="s2A">
+                  <input class="state" type="radio" name="s2" id="s2B">
+
+                  <nav class="choices reveal choices2" id="s2Choices" style="--after:4">
+                    <label class="choice" for="s2A">A — try to find a beginning or an end</label>
+                    <label class="choice" for="s2B">B — accept that it is infinite</label>
+                  </nav>
+
+                  <div class="backbar reveal back2" style="--after:5">
+                    <button class="backbtn" type="button" data-check="s10" data-scroll="#s1Choices">
+                      Back to previous memory
+                    </button>
+                  </div>
+
+                  <section class="result2">
+
+                    <section class="ending2" id="ending2">
+                      <div class="loopblock" style="--n:2">
+                        <p class="endtext seq" style="--i:0">
+                          You search for a first page and a last page.
+                          Each attempt produces more pages, more numbers.
+                          The book answers insistence with multiplication.
+                        </p>
+                        <p class="endtext seq" style="--i:1">
+                          Unable to locate your place, you close it.
+                          Other entrances wait elsewhere.
+                        </p>
+                      </div>
+
+                      <div class="forward reveal" style="--after:2">
+                        <div class="forwardtitle">Continue forward</div>
+                        <div class="forwardchoices">
+                          <a class="forwardchoice" href="garden.html">A — go to the garden path</a>
+                          <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                        </div>
+
+                        <div class="backbar reveal back2e" style="--after:3">
+                          <button class="backbtn" type="button" data-check="s20" data-scroll="#s2Choices">
+                            Back to previous memory
+                          </button>
+                        </div>
+                      </div>
+                    </section>
+
+                    <section class="node3" id="node3">
+
+                      <div class="loopblock" style="--n:3">
+                        <p class="text seq" style="--i:0">
+                          “If space is infinite,” the stranger said, “we may be at any point in space.
+                          If time is infinite, we may be at any point in time.”
+                        </p>
+                        <p class="text seq" style="--i:1">
+                          He offered to sell me the book for a large sum.
+                          I could not afford it, so I proposed an exchange:
+                          my pension money and my black-letter Wicliffe Bible.
+                        </p>
+                        <p class="text seq" style="--i:2">
+                          He examined the Bible with reverence. “It’s a deal,” he said.
+                        </p>
+                      </div>
+
+                      <input class="state" type="radio" name="s3" id="s30" checked>
+                      <input class="state" type="radio" name="s3" id="s3A">
+                      <input class="state" type="radio" name="s3" id="s3B">
+
+                      <nav class="choices reveal choices3" id="s3Choices" style="--after:3">
+                        <label class="choice" for="s3A">A — keep it for yourself</label>
+                        <label class="choice" for="s3B">B — show the book to others</label>
+                      </nav>
+
+                      <div class="backbar reveal back3" style="--after:4">
+                        <button class="backbtn" type="button" data-check="s20" data-scroll="#s2Choices">
+                          Back to previous memory
+                        </button>
+                      </div>
+
+                      <section class="result3">
+
+                        <section class="ending3" id="ending3">
+                          <div class="loopblock" style="--n:2">
+                            <p class="endtext seq" style="--i:0">
+                              You imagine witnesses, proof, shared astonishment.
+                              Yet the thought of other hands on the book fills you with unease.
+                            </p>
+                            <p class="endtext seq" style="--i:1">
+                              You hesitate, and the moment passes.
+                              Other paths remain open.
+                            </p>
+                          </div>
+
+                          <div class="forward reveal" style="--after:2">
+                            <div class="forwardtitle">Continue forward</div>
+                            <div class="forwardchoices">
+                              <a class="forwardchoice" href="garden.html">A — go to the garden path</a>
+                              <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                            </div>
+
+                            <div class="backbar reveal back3e" style="--after:3">
+                              <button class="backbtn" type="button" data-check="s30" data-scroll="#s3Choices">
+                                Back to previous memory
+                              </button>
+                            </div>
+                          </div>
+                        </section>
+
+                        <section class="node4" id="node4">
+
+                          <div class="loopblock" style="--n:2">
+                            <p class="text seq" style="--i:0">
+                              The man left and never returned.
+                              I hid the Book of Sand behind other volumes.
+                              Sleep abandoned me.
+                            </p>
+                            <p class="text seq" style="--i:1">
+                              I examined the book obsessively.
+                              Its illustrations appeared thousands of pages apart,
+                              never repeating.
+                              I began cataloguing them, without end.
+                            </p>
+                          </div>
+
+                          <input class="state" type="radio" name="s4" id="s40" checked>
+                          <input class="state" type="radio" name="s4" id="s4A">
+                          <input class="state" type="radio" name="s4" id="s4B">
+
+                          <nav class="choices reveal choices4" id="s4Choices" style="--after:2">
+                            <label class="choice" for="s4A">A — destroy it</label>
+                            <label class="choice" for="s4B">B — hide it in a library</label>
+                          </nav>
+
+                          <div class="backbar reveal back4" style="--after:3">
+                            <button class="backbtn" type="button" data-check="s30" data-scroll="#s3Choices">
+                              Back to previous memory
+                            </button>
+                          </div>
+
+                          <section class="result4">
+
+                            <section class="ending4" id="ending4">
+                              <div class="loopblock" style="--n:1">
+                                <p class="endtext seq" style="--i:0">
+                                  You think of fire, but fear infinite smoke.
+                                  Destruction offers no certainty.
+                                </p>
+                              </div>
+
+                              <div class="forward reveal" style="--after:1">
+                                <div class="forwardtitle">Continue forward</div>
+                                <div class="forwardchoices">
+                                  <a class="forwardchoice" href="garden.html">A — go to the garden path</a>
+                                  <a class="forwardchoice" href="ruins.html">B — go to the ruins</a>
+                                </div>
+
+                                <div class="backbar reveal back4e" style="--after:2">
+                                  <button class="backbtn" type="button" data-check="s40" data-scroll="#s4Choices">
+                                    Back to previous memory
+                                  </button>
+                                </div>
+                              </div>
+                            </section>
+
+                            <section class="node5">
+                              <div class="loopblock" style="--n:4">
+                                <p class="text seq" style="--i:0">
+                                  I realized the book was monstrous—not only because it was infinite,
+                                  but because it altered the way I read the world.
+                                </p>
+                                <p class="text seq" style="--i:1">
+                                  I hid it in the basement of the National Library,
+                                  among thousands of other volumes.
+                                </p>
+                                <p class="endtext seq" style="--i:2">
+                                  I no longer tried to possess the book, nor to understand it.
+                                  I had learned that infinite objects reveal themselves only through displacement.
+                                </p>
+                                <p class="endtext seq" style="--i:3">
+                                  From that moment on, I suspected all stories were entrances:
+                                  some opened into gardens where time forks,
+                                  others into ruins where dreams repeat themselves.
+                                </p>
+                              </div>
+
+                              <div class="forward reveal" style="--after:4">
+                                <div class="forwardtitle">Choose an entrance</div>
+                                <div class="forwardchoices">
+                                  <a class="forwardchoice" href="garden.html">A — enter the garden of forking paths</a>
+                                  <a class="forwardchoice" href="ruins.html">B — enter the circular ruins</a>
+                                </div>
+                              </div>
+                            </section>
+
+                          </section>
+                        </section>
+
+                      </section>
+                    </section>
+                  </section>
+
+                </section>
+              </section>
+
+            </div>
+          </div>
+
+          <div class="rightcol" aria-hidden="true">
+             <img class="sand-side-img" src="sand.png" alt="" />
+          </div>
+
+      </main>
+    </div>
+
+    <div class="col col-mid" aria-hidden="true"></div>
+    <div class="col col-right" aria-hidden="true"></div>
+  </div>
+
+  <script>
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".backbtn");
+      if (!btn) return;
+
+      const checkId = btn.dataset.check;
+      const scrollSel = btn.dataset.scroll;
+
+      const radio = document.getElementById(checkId);
+      if (radio) radio.checked = true;
+
+      const target = scrollSel ? document.querySelector(scrollSel) : null;
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    function shuffle(arr){
+      for (let i = arr.length - 1; i > 0; i--){
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function applyRandomSequence(){
+      document.querySelectorAll(".loopblock").forEach((block) => {
+        const items = Array.from(block.querySelectorAll(".seq"));
+        const n = items.length;
+        if (!n) return;
+
+        block.style.setProperty("--n", n);
+
+        const order = shuffle([...Array(n).keys()]);
+        items.forEach((el, idx) => {
+          el.style.setProperty("--i", order[idx]);
+        });
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", applyRandomSequence);
+  </script>
+
+</body>
+</html>

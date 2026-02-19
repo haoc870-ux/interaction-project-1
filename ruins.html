@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Circular Ruins</title>
+  <link rel="stylesheet" href="ruins.css" />
+</head>
+
+<body>
+
+  <div class="columns" aria-label="Three-column layout">
+
+    <div class="col col-left" aria-hidden="true">
+      <div class="firepanel" aria-hidden="true">
+        <img class="fireimg" src="fire.png" alt="" />
+      </div>
+    </div>
+
+    <div class="col col-mid" aria-hidden="true"></div>
+
+    <div class="col col-right">
+      <main class="page" aria-label="The Circular Ruins">
+
+        <header class="header">
+          <div class="title">The Circular Ruins</div>
+          <div class="author">Jorge Luis Borges</div>
+        </header>
+
+        <section class="content" aria-label="Node 1">
+          <p class="text" style="--d:-.8s">
+            No one saw him disembark in the unanimous night. Within days, everyone knew the taciturn man
+            came from the South. He kissed the mud, climbed the bank through blades that lacerated his flesh,
+            and crawled—bloodstained—into the circular enclosure crowned with a stone tiger or horse.
+          </p>
+          <p class="text" style="--d:-2.1s">
+            The circle was a temple devoured by ancient fires and profaned by jungle. Its god no longer received homage.
+            The stranger slept beneath the pedestal. When he woke, his wounds had healed. He closed his eyes again,
+            not from weakness, but from determination.
+          </p>
+          <p class="text" style="--d:-3.4s">
+            He knew this ruin was required for his invincible intent. He knew of another temple downstream,
+            also propitious. His immediate obligation was simple:
+            to dream.
+          </p>
+        </section>
+
+        <input class="state" type="radio" name="r1" id="r10" checked>
+        <input class="state" type="radio" name="r1" id="r1A">
+        <input class="state" type="radio" name="r1" id="r1B">
+
+        <nav class="choices" aria-label="Node 1 choices">
+          <label class="choice" for="r1A">A — create a person in waking reality</label>
+          <label class="choice" for="r1B">B — create a person through dreaming</label>
+        </nav>
+
+        <section class="result" aria-label="Node 1 result">
+
+          <section class="ending1" aria-label="Node 1A ending">
+            <p class="endtext" style="--d:-.8s">
+              You attempt to make a man by ordinary means. The ruins refuse you.
+              This temple is not for birth or craft. It demands the other method: sleep, vision, illusion.
+              Your intent breaks the mystery’s law, and the story ends before it begins.
+            </p>
+            <div class="forward" aria-label="Continue forward">
+              <div class="forwardtitle">Continue forward</div>
+              <div class="forwardchoices">
+                <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                <a class="forwardchoice" href="garden.html">B — go to the garden path</a>
+              </div>
+            </div>
+            <div class="backbar reveal back1e">
+              <button class="backbtn" type="button" data-check="r10">Back to previous memory</button>
+            </div>
+          </section>
+
+          <section class="node2" aria-label="Node 2">
+            <p class="text" style="--d:-.8s">
+              At first, his dreams were chaotic. Soon they became dialectic.
+              He dreamed himself in the center of a circular amphitheater—almost the burnt temple—
+              with tiers of taciturn students whose faces were distant as centuries, yet precise.
+            </p>
+            <p class="text" style="--d:-2.1s">
+              He lectured them in anatomy, cosmography, and magic. They listened anxiously,
+              answering as if an examination could redeem one of them from empty illusion
+              and interpolate him into the real world.
+            </p>
+            <p class="text" style="--d:-3.4s">
+              Waking or asleep, he judged their answers. He refused imposters.
+              In certain perplexities he sensed a growing intelligence.
+              He was seeking a soul worthy of participating in the universe.
+            </p>
+            <p class="text" style="--d:-4.6s">
+              After many nights he understood: the obedient pupils rose only to affection.
+              Only those who dared to oppose him pre-existed a little more.
+              One afternoon he dismissed the whole illusory class and kept only one pupil:
+              taciturn, sallow, intractable, with sharp features.
+            </p>
+            <p class="text" style="--d:-5.5s">
+              Then catastrophe: one day he woke and understood, bitterly, that he had not dreamed.
+            </p>
+
+            <input class="state" type="radio" name="r2" id="r20" checked>
+            <input class="state" type="radio" name="r2" id="r2A">
+            <input class="state" type="radio" name="r2" id="r2B">
+
+            <nav class="choices choices2" aria-label="Node 2 choices">
+              <label class="choice" for="r2A">A — choose the pupil who dares to oppose</label>
+              <label class="choice" for="r2B">B — choose the obedient pupil</label>
+            </nav>
+
+            <div class="backbar reveal back2">
+              <button class="backbtn" type="button" data-check="r10">Back to previous memory</button>
+            </div>
+
+            <section class="result2" aria-label="Node 2 result">
+              <section class="ending2" aria-label="Node 2B ending">
+                <p class="endtext" style="--d:-.8s">
+                  You keep the obedient pupil. He absorbs doctrine but never becomes an individual.
+                  There is affection, but no ascent—no spark that can carry a soul into reality.
+                  The figure remains hollow, and your project fails quietly.
+                </p>
+                <div class="forward" aria-label="Continue forward">
+                  <div class="forwardtitle">Continue forward</div>
+                  <div class="forwardchoices">
+                    <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                    <a class="forwardchoice" href="garden.html">B — go to the garden path</a>
+                  </div>
+                </div>
+                <div class="backbar reveal back2e">
+                  <button class="backbtn" type="button" data-check="r20">Back to previous memory</button>
+                </div>
+              </section>
+
+              <section class="node3" aria-label="Node 3">
+                <p class="text" style="--d:-.8s">
+                  Before resuming his task, he waited until the moon’s disk was perfect.
+                  He purified himself in river water, worshiped planetary gods,
+                  pronounced prescribed syllables of a mighty name, and went to sleep.
+                </p>
+                <p class="text" style="--d:-2.1s">
+                  He dreamed almost immediately, with his heart throbbing:
+                  something warm and secret, the size of a clenched fist,
+                  garnet-colored within a human body as yet without face or sex.
+                </p>
+                <p class="text" style="--d:-3.4s">
+                  For fourteen lucid nights he dreamed it with meticulous love.
+                  He did not touch it; he only observed it, rectified it with a glance,
+                  and perceived it from all angles and distances.
+                </p>
+                <p class="text" style="--d:-4.6s">
+                  On the fourteenth night he lightly touched the pulmonary artery,
+                  then the whole heart, outside and inside.
+                  He was satisfied.
+                </p>
+                <p class="text" style="--d:-5.5s">
+                  He deliberately did not dream for a night.
+                  Then he invoked another name and undertook another organ.
+                  Within a year he had come to the skeleton and the eyelids.
+                  The innumerable hair was perhaps the most difficult.
+                  He dreamed an entire young man—sleeping, silent, eyes closed.
+                </p>
+
+                <input class="state" type="radio" name="r3" id="r30" checked>
+                <input class="state" type="radio" name="r3" id="r3A">
+                <input class="state" type="radio" name="r3" id="r3B">
+
+                <nav class="choices choices3" aria-label="Node 3 choices">
+                  <label class="choice" for="r3A">A — dream the complete man at once</label>
+                  <label class="choice" for="r3B">B — create him gradually, organ by organ</label>
+                </nav>
+
+                <div class="backbar reveal back3">
+                  <button class="backbtn" type="button" data-check="r20">Back to previous memory</button>
+                </div>
+
+                <section class="result3" aria-label="Node 3 result">
+                  <section class="ending3" aria-label="Node 3A ending">
+                    <p class="endtext" style="--d:-.8s">
+                      You attempt the whole body at once. The image arrives too quickly, without structure,
+                      and collapses like a rushed sentence. The dreamed figure cannot hold together.
+                      Creation fails by skipping its own method.
+                    </p>
+                    <div class="forward" aria-label="Continue forward">
+                      <div class="forwardtitle">Continue forward</div>
+                      <div class="forwardchoices">
+                        <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                        <a class="forwardchoice" href="garden.html">B — go to the garden path</a>
+                      </div>
+                    </div>
+                    <div class="backbar reveal back3e">
+                      <button class="backbtn" type="button" data-check="r30">Back to previous memory</button>
+                    </div>
+                  </section>
+
+                  <section class="node4" aria-label="Node 4">
+                    <p class="text" style="--d:-.8s">
+                      At twilight he dreamed of a statue that trembled with life.
+                      It was not merely a tiger or a colt, but both—and also a bull, a rose, a storm.
+                      The multiple god revealed that his earthly name was Fire.
+                    </p>
+                    <p class="text" style="--d:-2.1s">
+                      Fire told him: in this circular temple and others like it, people once worshiped him.
+                      He would magically animate the dreamed phantom so that all creatures—
+                      except Fire itself and the dreamer—would believe him flesh and blood.
+                    </p>
+                    <p class="text" style="--d:-3.4s">
+                      Fire commanded that once the man had been instructed in the rites,
+                      he should be sent to another ruined temple downstream, so that some voice
+                      would glorify him in that deserted edifice.
+                    </p>
+                    <p class="text" style="--d:-4.6s">
+                      In the dream of the man who dreamed, the dreamed one awoke.
+                    </p>
+
+                    <input class="state" type="radio" name="r4" id="r40" checked>
+                    <input class="state" type="radio" name="r4" id="r4A">
+                    <input class="state" type="radio" name="r4" id="r4B">
+
+                    <nav class="choices choices4" aria-label="Node 4 choices">
+                      <label class="choice" for="r4A">A — tell him the truth: he is a dream</label>
+                      <label class="choice" for="r4B">B — erase the memory of being dreamed</label>
+                    </nav>
+
+                    <div class="backbar reveal back4">
+                      <button class="backbtn" type="button" data-check="r30">Back to previous memory</button>
+                    </div>
+
+                    <section class="result4" aria-label="Node 4 result">
+                      <section class="ending4" aria-label="Node 4A ending">
+                        <p class="endtext" style="--d:-.8s">
+                          You tell him he is a phantom. The knowledge spreads like a crack.
+                          His steps lose weight, his certainty dissolves, and the rite cannot hold.
+                          The existence you built collapses under the burden of explanation.
+                        </p>
+                        <div class="forward" aria-label="Continue forward">
+                          <div class="forwardtitle">Continue forward</div>
+                          <div class="forwardchoices">
+                            <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                            <a class="forwardchoice" href="garden.html">B — go to the garden path</a>
+                          </div>
+                        </div>
+                        <div class="backbar reveal back4e">
+                          <button class="backbtn" type="button" data-check="r40">Back to previous memory</button>
+                        </div>
+                      </section>
+
+                      <section class="node5" aria-label="Node 5">
+                        <p class="text" style="--d:-.8s">
+                          Gradually, he began accustoming his son to reality.
+                          He ordered him to place a flag on a faraway peak; the next day the flag was there.
+                          He tried other experiments, each more audacious, until he understood—bitterly—
+                          that the young man was ready to be born.
+                        </p>
+                        <p class="text" style="--d:-2.1s">
+                          That night he kissed him for the first time and sent him toward the other temple downstream,
+                          across jungle and marsh. And so the dreamed one would never know he was a phantom,
+                          the dreamer destroyed in him all memory of apprenticeship.
+                        </p>
+
+                        <input class="state" type="radio" name="r7" id="r70" checked>
+                        <input class="state" type="radio" name="r7" id="r7A">
+                        <input class="state" type="radio" name="r7" id="r7B">
+
+                        <nav class="choices choices5" aria-label="Node 5 choices">
+                          <label class="choice" for="r7A">A — walk into the fire and accept fate</label>
+                          <label class="choice" for="r7B">B — fear the flames and flee</label>
+                        </nav>
+
+                        <div class="backbar reveal back5">
+                          <button class="backbtn" type="button" data-check="r40">Back to previous memory</button>
+                        </div>
+
+                        <section class="result5" aria-label="Node 7 result">
+                          <section class="ending7b" aria-label="Node 7B ending">
+                            <p class="endtext" style="--d:-.8s">
+                              You flee the fire. The decision postpones truth, but does not erase it.
+                              The ruins burn behind you; the question follows you. Refusing the flame,
+                              you refuse the only proof the story offers.
+                            </p>
+                            <div class="forward" aria-label="Continue forward">
+                              <div class="forwardtitle">Continue forward</div>
+                              <div class="forwardchoices">
+                                <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                                <a class="forwardchoice" href="garden.html">B — go to the garden path</a>
+                              </div>
+                            </div>
+                            <div class="backbar reveal back7b">
+                              <button class="backbtn" type="button" data-check="r70">Back to previous memory</button>
+                            </div>
+                          </section>
+
+                          <section class="ending7a" aria-label="Node 7A ending">
+                            <p class="text" style="--d:-.8s">
+                              The sanctuary of Fire was destroyed by fire. In a dawn without birds,
+                              the wizard saw concentric flames licking the walls. He thought of water,
+                              then understood death was coming to crown his old age and absolve him.
+                            </p>
+                            <p class="text" style="--d:-2.1s">
+                              He walked toward the sheets of flame. They did not bite his flesh;
+                              they caressed him and flooded him without heat or combustion.
+                            </p>
+                            <p class="text" style="--d:-3.4s">
+                              With relief, with humiliation, with terror, he understood:
+                              he too was an illusion—that someone else was dreaming him.
+                            </p>
+
+                            <div class="forward" aria-label="Choose next entrance">
+                              <div class="forwardtitle">Choose an entrance</div>
+                              <div class="forwardchoices">
+                                <a class="forwardchoice" href="sand.html">A — go to the Book of Sand</a>
+                                <a class="forwardchoice" href="garden.html">B — go to the garden path</a>
+                              </div>
+                            </div>
+                          </section>
+
+                        </section>
+                      </section>
+                    </section>
+                  </section>
+
+                </section>
+              </section>
+            </section>
+
+          </section>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".backbtn");
+      if (!btn) return;
+      const radio = document.getElementById(btn.dataset.check);
+      if (radio) radio.checked = true;
+    });
+  </script>
+
+</body>
+</html>
